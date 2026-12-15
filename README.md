@@ -17,5 +17,5 @@ hugo server
 ```
 
 ## Déploiement
-Push sur `main` : le workflow construit et publie automatiquement.
+Push sur `main` : le workflow construit et publie automatiquement
 Réglages GitHub : Settings → Pages → Source: GitHub Actions.
