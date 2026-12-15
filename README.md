@@ -13,7 +13,7 @@ Site statique du club de modélisme indoor de Plouvien (Finistère).
 ## Démarrage local
 ```
 hugo mod get github.com/nunocoracao/blowfish/v2
-hugo server
+hugo server 
 ```
 
 ## Déploiement
