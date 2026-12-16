@@ -6,9 +6,9 @@ heroLead: "Association loi 1901 créée en 2008, affiliée à la FFAM — dédi�
 heroImage: "images/hero.svg"
 heroButtons:
   - label: "Découvrir le club"
-    url: "/nijebarzh/le-club/"
+    url: "/le-club/"
   - label: "La voltige F3P"
-    url: "/nijebarzh/f3p/"
+    url: "/f3p/"
     style: "outline"
 ---
 
