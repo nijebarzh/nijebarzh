@@ -11,7 +11,7 @@ Modèle **Cartoon Warbirds** du fabricant [RC-Factory](https://www.rcfactory.es/
 
 | Caractéristique | Valeur |
 |---|---|
-| Envergure | |
+| Envergure | 90 cm |
 | Poids | |
 | Moteur | |
 | Contrôleur | |
