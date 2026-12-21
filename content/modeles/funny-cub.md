@@ -1,6 +1,6 @@
 ---
 title: "Funny Cub"
-weight: 17
+weight: 2
 categorie: "avion indoor"
 featureimage: "modeles-du-club/FunnyCub.jpg"
 ---

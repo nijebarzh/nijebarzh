@@ -1,6 +1,6 @@
 ---
 title: "Hélicoptère indoor"
-weight: 85
+weight: 4
 categorie: "hélicoptère indoor"
 featureimage: "modeles-du-club/Helico1.jpg"
 ---

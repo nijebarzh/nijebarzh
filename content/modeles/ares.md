@@ -1,6 +1,6 @@
 ---
 title: "Ares"
-weight: 15
+weight: 1
 categorie: "avion indoor"
 featureimage: "modeles-du-club/Ares.jpg"
 ---
