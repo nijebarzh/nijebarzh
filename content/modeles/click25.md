@@ -12,7 +12,7 @@ Modèle **Click 25** – Avion RC de voltige 3D **RC-Factory**
 | Caractéristique | Valeur |
 |---|---|
 | Envergure | 84 cm |
-| Poids | |
+| Poids | 125 g |
 
 {{< gallery >}}
 {{< figure src="../../images/modeles-du-club/Click25.jpg" caption="Click 25" >}}
